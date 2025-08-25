@@ -1,0 +1,42 @@
+@use './variables.scss';
+
+.header {
+ position: fixed;
+ top: 0;
+ left: 0;
+ right: 0;
+ z-index: 99;
+ border-bottom: variables.$border;
+ background-color: variables.$bg;
+
+ section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  /*navbar*/
+  .navbar a{
+    margin: 0 1rem;
+    font-size: 1.5rem;
+    color: #fff;
+
+    &:hover {
+      color: variables.$main-color;
+      border-bottom: 0.1rem solid variables.$main-color;
+      padding: 0.5rem;
+      font-size: 1.6rem;
+    }
+  }
+  /*Icons Area*/
+  .icons img {
+    margin: 1rem;
+    cursor: pointer;
+    &:hover {
+      width: 35px;
+      height: 35px;
+    }
+  }
+ }
+}
+

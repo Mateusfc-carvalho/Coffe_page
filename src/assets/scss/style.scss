@@ -1,0 +1,52 @@
+@use './variables.scss';
+@use './header.scss';
+@use './main.scss';
+@use './menu.scss';
+@use './review.scss';
+@use './address.scss';
+@use './footer.scss';
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: 0.3s ease-in;
+  font-size: 10px;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: variables.$bg;
+}
+  // adjusted image
+.user {
+  height: 7rem;
+  width: 7rem;
+  border-radius: 50%;
+}
+
+.text-constrast {
+  color: variables.$main-color;
+  font-size: 5.6rem;
+}
+.title-formated {
+  text-align: center;
+  scroll-margin-top: 170px;
+  margin: 2rem 0;
+}
+.title {
+  color: variables.$main-color;
+  font-size: 4.3rem;
+  margin: 2.1rem 0;
+
+  span {
+    color: variables.$text-default;
+    font-size: 4.3rem;
+
+  }
+}

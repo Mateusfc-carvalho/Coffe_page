@@ -1,0 +1,32 @@
+@use './variables.scss';
+
+.review-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 1.5rem;
+
+
+  .box {
+    gap: 1.5rem;
+    justify-items: center;
+    border: variables.$border;
+    text-align: center;
+    padding: 3rem 2rem;
+
+    p {
+      font-size: 1.5rem;
+      color: variables.$text-default;
+      padding: 2rem 0;
+      line-height: 1.8;
+      font-weight: 200;
+    }
+
+    h3 {
+      font-size: 2rem;
+      color: variables.$text-default;
+      padding: 2rem 0;
+      line-height: 1.8;
+      font-weight: bolder;
+    }
+  }
+}

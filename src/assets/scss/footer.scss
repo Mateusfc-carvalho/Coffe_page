@@ -1,0 +1,32 @@
+@use './variables.scss';
+
+footer {
+  text-align: center;
+  margin: 3rem;
+
+  .share {
+    padding: 1rem 0;
+
+    img {
+      margin: 0.3rem;
+      cursor: pointer;
+      padding: 1rem;
+      width: 5rem;
+      height: 5rem;
+
+      &:hover {
+        background-color: variables.$main-color;
+      }
+    }
+
+  }
+  p {
+    color: variables.$text-default;
+    font-size: 2rem;
+
+    span {
+      font-size: 2rem;
+      color: variables.$main-color;
+    }
+  }
+}

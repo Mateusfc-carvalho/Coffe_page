@@ -1,0 +1,267 @@
+@charset "UTF-8";
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 99;
+  border-bottom: 0.1rem solid rgba(255, 255, 255, 0.3);
+  background-color: #010103;
+}
+.header section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  /*navbar*/
+  /*Icons Area*/
+}
+.header section .navbar a {
+  margin: 0 1rem;
+  font-size: 1.5rem;
+  color: #fff;
+}
+.header section .navbar a:hover {
+  color: #d3ad7f;
+  border-bottom: 0.1rem solid #d3ad7f;
+  padding: 0.5rem;
+  font-size: 1.6rem;
+}
+.header section .icons img {
+  margin: 1rem;
+  cursor: pointer;
+}
+.header section .icons img:hover {
+  width: 35px;
+  height: 35px;
+}
+
+/*estilo genérico para Section*/
+section {
+  padding: 3rem 2rem;
+  margin: 0 auto;
+  max-width: 1300px;
+}
+
+/*Home area*/
+.home-container {
+  background-image: url("../image/homePage.png");
+  height: 100vh;
+  background-position: top center;
+  background-attachment: fixed;
+  background-size: cover;
+  image-rendering: pixelated;
+  background-repeat: no-repeat;
+  margin-top: 40px;
+  transition: background-position 0.6s ease;
+}
+
+#home {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.content {
+  max-width: 60rem;
+}
+.content h3 {
+  color: #fff;
+  font-size: 5.6rem;
+}
+.content p {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 300;
+  line-height: 1.8;
+  padding: 1rem 0;
+}
+
+.btn {
+  background-color: #d3ad7f;
+  color: #fff;
+  padding: 1rem 3rem;
+  font-size: 1.7rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  display: inline-block;
+}
+.btn:hover {
+  transform: scale(1.06);
+}
+
+/*About area*/
+.about .row {
+  display: flex;
+  align-items: center;
+  background-color: #13131a;
+  gap: 1.5rem;
+}
+.about .content {
+  padding: 2rem;
+}
+.about .content h3 {
+  font-size: 3rem;
+  color: #fff;
+}
+.about .content p {
+  font-size: 1.6rem;
+  color: #fff;
+  line-height: 1.8;
+}
+
+.box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+.box-container .card {
+  text-align: center;
+  border: 0.1rem solid rgba(255, 255, 255, 0.3);
+  padding: 5rem;
+  cursor: pointer;
+}
+.box-container .card img {
+  height: 10rem;
+}
+.box-container .card h3 {
+  color: #fff;
+  font-size: 2rem;
+  padding: 1rem 0;
+}
+.box-container .card .price {
+  color: #fff;
+  font-size: 2.5rem;
+  padding: 0.5rem 0;
+}
+.box-container .card span {
+  text-decoration: line-through;
+  font-size: 1.5rem;
+  font-weight: lighter;
+}
+.box-container .card a {
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+}
+.box-container .card:hover {
+  background-color: #fff;
+}
+.box-container .card:hover > * {
+  color: #13131a;
+}
+
+.review-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 1.5rem;
+}
+.review-container .box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+  border: 0.1rem solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  padding: 3rem 2rem;
+}
+.review-container .box p {
+  font-size: 1.5rem;
+  color: #fff;
+  padding: 2rem 0;
+  line-height: 1.8;
+  font-weight: 200;
+}
+.review-container .box h3 {
+  font-size: 2rem;
+  color: #fff;
+  padding: 2rem 0;
+  line-height: 1.8;
+  font-weight: bolder;
+}
+
+.address {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.address .iframe-container {
+  border: 1rem groove #d3ad7f;
+}
+.address .iframe-container iframe {
+  max-width: 100%;
+}
+
+footer {
+  text-align: center;
+  margin: 3rem;
+}
+footer .share {
+  padding: 1rem 0;
+}
+footer .share img {
+  margin: 0.3rem;
+  cursor: pointer;
+  padding: 1rem;
+  width: 5rem;
+  height: 5rem;
+}
+footer .share img:hover {
+  background-color: #d3ad7f;
+}
+footer p {
+  color: #fff;
+  font-size: 2rem;
+}
+footer p span {
+  font-size: 2rem;
+  color: #d3ad7f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: 0.3s linear;
+  font-size: 10px;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: #010103;
+}
+
+.user {
+  height: 7rem;
+  width: 7rem;
+  border-radius: 50%;
+}
+
+.text-constrast {
+  color: #d3ad7f;
+  font-size: 5.6rem;
+}
+
+.title-formated {
+  text-align: center;
+  scroll-margin-top: 170px;
+  margin: 2rem 0;
+}
+
+.title {
+  color: #d3ad7f;
+  font-size: 4.3rem;
+  margin: 2.1rem 0;
+}
+.title span {
+  color: #fff;
+  font-size: 4.3rem;
+}
+
+/*# sourceMappingURL=style.css.map */

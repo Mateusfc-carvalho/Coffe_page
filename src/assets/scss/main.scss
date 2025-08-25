@@ -1,0 +1,86 @@
+/*estilo genérico para Section*/
+@use './variables.scss';
+section {
+  padding: 3rem 2rem;
+  margin: 0 auto;
+  max-width: 1300px;
+}
+ /*Home area*/
+.home-container {
+  background-image: url("../image/homePage.png");
+  height: 100vh;
+  background-position: top center;
+  background-attachment: fixed;
+  background-size: cover;
+  image-rendering: pixelated;
+  background-repeat: no-repeat;
+  margin-top: 40px;
+  transition: background-position 0.6s ease;
+}
+
+#home {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.content {
+  max-width: 60rem;
+
+
+  h3 {
+    color: variables.$text-default;
+    font-size: 5.6rem;
+  }
+
+  p {
+    color: variables.$text-default;
+    font-size: 1.8rem;
+    font-weight: 300;
+    line-height: 1.8;
+    padding: 1rem 0;
+  }
+}
+
+.btn {
+  background-color: variables.$main-color;
+  color: variables.$text-default;
+  padding: 1rem 3rem;
+  font-size: 1.7rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  display: inline-block;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+}
+
+/*About area*/
+.about {
+
+.row {
+  display: flex;
+  align-items: center;
+  background-color: variables.$black;
+  gap: 1.5rem;
+
+}
+
+.content {
+  padding: 2rem;
+
+  h3 {
+    font-size: 3rem;
+    color: variables.$text-default;
+  }
+  p {
+    font-size: 1.6rem;
+    color: variables.$text-default;
+    line-height: 1.8;
+  }
+}
+
+}
+
+
